@@ -5,6 +5,7 @@ import { switchToVerticalNavOnLtOverlayNavBreakpoint } from '@layouts/utils'
 
 const DefaultLayoutWithHorizontalNav = defineAsyncComponent(() => import('./components/DefaultLayoutWithHorizontalNav.vue'))
 const DefaultLayoutWithVerticalNav = defineAsyncComponent(() => import('./components/DefaultLayoutWithVerticalNav.vue'))
+const BottomNav = defineAsyncComponent(() => import('@/pages/components/BottomNav.vue'))
 const configStore = useConfigStore()
 
 // ℹ️ This will switch to vertical nav when define breakpoint is reached when in horizontal nav layout
@@ -49,6 +50,12 @@ watch([
       </Suspense>
     </RouterView>
   </Component>
+  
+  <!-- Mobile/Tablet bottom navigation -->
+  <BottomNav class="lg:hidden" />
+  
+  <!-- Spacer to prevent content from being hidden behind BottomNav on mobile -->
+  <div class="h-20 lg:hidden" />
 </template>
 
 <style lang="scss">

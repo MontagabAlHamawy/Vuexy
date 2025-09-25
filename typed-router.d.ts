@@ -55,6 +55,7 @@ declare module 'vue-router/auto-routes' {
     'components-api-stats-cards': RouteRecordInfo<'components-api-stats-cards', '/components/ApiStatsCards', Record<never, never>, Record<never, never>>,
     'components-avatar': RouteRecordInfo<'components-avatar', '/components/avatar', Record<never, never>, Record<never, never>>,
     'components-badge': RouteRecordInfo<'components-badge', '/components/badge', Record<never, never>, Record<never, never>>,
+    'components-bottom-nav': RouteRecordInfo<'components-bottom-nav', '/components/BottomNav', Record<never, never>, Record<never, never>>,
     'components-button': RouteRecordInfo<'components-button', '/components/button', Record<never, never>, Record<never, never>>,
     'components-chip': RouteRecordInfo<'components-chip', '/components/chip', Record<never, never>, Record<never, never>>,
     'components-dialog': RouteRecordInfo<'components-dialog', '/components/dialog', Record<never, never>, Record<never, never>>,
