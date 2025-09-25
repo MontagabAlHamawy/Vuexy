@@ -7,7 +7,7 @@ export default [
   {
     title: 'API Data',
     icon: { icon: 'tabler-link' },
-    to: 'dashboards',
+    to: 'dashboards-apidata',
     badgeContent: '2',
     badgeClass: 'bg-success',
   },
